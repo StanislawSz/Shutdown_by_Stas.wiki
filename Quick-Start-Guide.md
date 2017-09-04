@@ -35,3 +35,9 @@ In this tab after click button `Testuj` you can see your actual ping for `google
 
 In this tab you can create account on server and login into your account what allowed you to remote power off your computer by your smartphone.
 When your program is connecten tab name will be change to `Online` and set color to green.
+
+## Working program  
+![Dzialanie image](https://github.com/StanislawSz/Shutdown_by_Stas/blob/master/Images/Dzialanie.JPG)
+
+Woorking program show you time to do operation.  
+To stop this just click button `Zatrzymaj`.
