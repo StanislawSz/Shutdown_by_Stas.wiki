@@ -39,5 +39,5 @@ When your program is connecten tab name will be change to `Online` and set color
 ## Working program  
 ![Dzialanie image](https://github.com/StanislawSz/Shutdown_by_Stas/blob/master/Images/Dzialanie.JPG)
 
-Woorking program show you time to do operation.  
+Working program show you time to do operation.  
 To stop this just click button `Zatrzymaj`.
