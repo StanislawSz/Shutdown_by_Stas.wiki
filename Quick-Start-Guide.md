@@ -34,7 +34,7 @@ In this tab after click button `Testuj` you can see your actual ping for `google
 ![Polaczenie image](https://github.com/StanislawSz/Shutdown_by_Stas/blob/master/Images/Polaczenie.JPG)  
 
 In this tab you can create account on server and login into your account what allowed you to remote power off your computer by your smartphone.  
-Android app [https://github.com/StanislawSz/Shutdown_by_Stas_Mobileapp](Shutdown_by_Stas_Mobileapp link)  
+Android app [https://github.com/StanislawSz/Shutdown_by_Stas_Mobileapp](Shutdown_by_Stas_Mobileapp)  
 When your program is connecten tab name will be change to `Online` and set color to green.
 
 ## Working program  
