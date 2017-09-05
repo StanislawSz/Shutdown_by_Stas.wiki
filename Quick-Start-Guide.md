@@ -28,7 +28,7 @@ For exaple:
 ## Ping  
 ![Ping image](https://github.com/StanislawSz/Shutdown_by_Stas/blob/master/Images/Ping.JPG)  
 
-In this tab after click button `Testuj` you can see your actual ping for `google.com` with avarge, max, min value.   
+In this tab after click button `Testuj` you can see your actual ping for `google.com` with average, max, min value.   
 
 ## Polaczenie  
 ![Polaczenie image](https://github.com/StanislawSz/Shutdown_by_Stas/blob/master/Images/Polaczenie.JPG)  
